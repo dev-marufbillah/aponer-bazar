@@ -1,0 +1,177 @@
+# আপনার বাজার | APONER BAZAR
+
+**APONER BAZAR is an online shop owned by Maruf Salauddin, built on HelloSquare — the free, open-source shop software for Bangladeshi businesses.**
+
+The storefront, admin panel and layout are the same as the reference build; only the brand, the database, the admin account and the deployment are separate. Footer credit: `Developed & Maintained by Maruf Salauddin.`
+Install it on a small server, connect **your own** bKash/SSLCommerz/aamarPay, couriers, SMS and ad pixels
+in the admin panel, and start taking orders. No monthly platform fee, no commission on your sales.
+
+The storefront uses the APONER BAZAR name. The original licence, NOTICE and required HelloSquare/Jahid Sinha
+attribution are kept; see [LICENSE](LICENSE), [NOTICE](NOTICE) and [TRADEMARKS.md](TRADEMARKS.md).
+
+## This computer's local shop
+
+- On Windows, double-click `start-shop.bat` to start the local database and shop and open the browser.
+- Shop: <http://127.0.0.1:8000>
+- Admin: <http://127.0.0.1:8000/admin>
+- Before any public launch, create the owner's secure admin account, configure production services and publish
+  the modified source as required by the licence. Do not use demo credentials on a live shop.
+
+## Upstream HelloSquare project
+
+The original project is open source. Its code-level names and technical documentation remain where needed for
+licensing, attribution and maintenance.
+
+## Upstream HelloSquare live demo (separate from this local shop)
+
+Try it in your browser, nothing to install:
+
+| | Link | Login |
+|---|---|---|
+| 🛒 **Shop** | [demo.147-139-190-202.sslip.io](https://demo.147-139-190-202.sslip.io) | none needed |
+| ⚙️ **Admin panel** | [demo.147-139-190-202.sslip.io/admin](https://demo.147-139-190-202.sslip.io/admin) | ID `admin` · password `admin` |
+
+The demo uses sample products and fake payments and couriers, so nothing real is charged or sent. Everyone
+shares it, so please don't enter your real phone number or address. Settings that could lock other visitors
+out (staff, passwords, updates, outside services) are view-only, and all data resets every few hours.
+
+## Screenshots
+
+**The shop**
+
+| Home | Product | Checkout |
+|---|---|---|
+| ![Shop home page](docs/screenshots/shop-home.jpg) | ![Product page](docs/screenshots/shop-product.jpg) | ![Checkout page](docs/screenshots/shop-checkout.jpg) |
+
+**On a phone**
+
+| Home | Product | Checkout |
+|---|---|---|
+| <img src="docs/screenshots/mobile-home.jpg" alt="Home page on a phone" width="250"> | <img src="docs/screenshots/mobile-product.jpg" alt="Product page on a phone" width="250"> | <img src="docs/screenshots/mobile-checkout.jpg" alt="Checkout on a phone" width="250"> |
+
+**The admin panel**
+
+| Dashboard | Orders |
+|---|---|
+| ![Admin dashboard](docs/screenshots/admin-dashboard.jpg) | ![Orders table](docs/screenshots/admin-orders.jpg) |
+
+**Landing pages**
+
+| Build with blocks | Or design with your own AI | The finished page |
+|---|---|---|
+| ![Landing page builder](docs/screenshots/admin-landing-builder.jpg) | ![Landing page designed with your own AI](docs/screenshots/admin-landing-own-ai.jpg) | ![A finished landing page](docs/screenshots/landing-page.jpg) |
+
+[![Support HelloSquare: buy us a tea](https://img.shields.io/badge/Support_HelloSquare-buy_us_a_tea-ffc928?style=for-the-badge&labelColor=151515)](https://jahidsinha.com/cha/)
+
+## Shops using HelloSquare
+
+| Shop | Website |
+|---|---|
+| The Scented Wash | [shop.smtradevalley.com](https://shop.smtradevalley.com/) |
+| Rihalah | [rihalah.com](https://rihalah.com/) |
+
+These are independent shops; being listed is not a recommendation. Using HelloSquare too?
+[Add your shop](https://github.com/Jahid15/hellosquare/issues/new?template=add-my-shop.yml).
+To have a shop removed, [open an issue](https://github.com/Jahid15/hellosquare/issues/new).
+
+## What the free version includes
+
+- 🇧🇩 **Built for Bangladesh**: the shop layout Bangladeshi shoppers already know, Bangla and English,
+  guest checkout with a phone number, cash on delivery, district/thana delivery charges, phone orders.
+- 🛡️ **Fake-order protection**: courier delivery history (Steadfast, Pathao, Carrybee), risk score from your
+  own orders, SMS code check, advance delivery charge, blocklist, incomplete-checkout follow-up.
+- 💳 **Payments**: bKash, SSLCommerz, aamarPay and manual Send Money, all verified server-to-server.
+- 🚚 **Couriers**: Steadfast, Pathao and Carrybee booking and tracking.
+- 🔗 **Works with EcomDrive**: orders go to your EcomDrive panel, and status and stock come back.
+- 💬 **SMS and alerts**: order updates in Bangla or English (Bulk SMS BD), Telegram alerts for staff.
+- 🚀 **Marketing**: landing pages for Facebook ads, combo and quantity offers, coupons, banners, reviews.
+- 📈 **Tracking**: Meta Pixel + Conversions API, GA4, Google Ads, GTM, TikTok, Clarity; Purchase is sent
+  only for real orders.
+- 🔎 **SEO**: clean URLs, structured data, sitemap, product catalogue feed.
+- 🤖 **AI shopping assistant** with your own Claude or OpenAI-compatible key.
+- 👥 **Staff roles** with granular permissions, 2FA and an audit log.
+- 🔄 **One-click updates** from the admin panel, with backup.
+- 💸 **Runs on a 1 GB RAM VPS or shared hosting** ([PERFORMANCE.md](docs/PERFORMANCE.md)).
+
+## Get started
+
+| I want to… | Read |
+|---|---|
+| Put my shop online | [docs/INSTALLATION.md](docs/INSTALLATION.md): one command on a VPS · [shared hosting](docs/guides/SHARED_HOSTING.md) · step by step on [Alibaba Cloud](docs/guides/ALIBABA_CLOUD.md) |
+| Connect payments, couriers, SMS, pixels | [docs/CONFIGURATION.md](docs/CONFIGURATION.md) and [docs/INTEGRATIONS.md](docs/INTEGRATIONS.md) |
+| Use Cloudflare | [docs/CLOUDFLARE.md](docs/CLOUDFLARE.md) |
+| Update to a new version | [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) |
+| Back up and restore | [docs/BACKUP.md](docs/BACKUP.md) |
+| Fix a problem | [docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md) |
+| Change the code (with or without AI tools) | [CONTRIBUTING.md](CONTRIBUTING.md), [AGENTS.md](AGENTS.md), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) |
+
+Try it on your computer in demo mode (sample products, nothing real is sent):
+
+```sh
+git clone https://github.com/Jahid15/hellosquare.git && cd hellosquare
+composer install && cp .env.example .env && php artisan key:generate   # set DB_* in .env first
+php artisan hellosquare:install --demo
+npm install && npm run build && php artisan serve
+```
+
+## Not technical? We can set it up for you
+
+HelloSquare is free, but running a shop well takes time. The author's team offers:
+
+- **Done-for-you setup**: server, domain and HTTPS, your logo and colours, products, bKash and courier
+  accounts, SMS, Facebook Pixel + Conversions API, ready to take orders.
+- **Advanced tracking setup**: server-side tracking through Cloudflare or a tag server, so fewer sales are
+  lost to ad blockers and your ads learn faster.
+- **Custom changes**: your own design, features and integrations.
+- **Office phone setup**: the calling feature is free; we connect your VoIP number or PBX for you.
+- **Care plan**: updates, backups and help when something breaks.
+
+**Contact (Bangla or English):**
+
+- WhatsApp: [@jahidsinha1](https://wa.me/message/LFYDJEJ2CGN4D1)
+- Facebook: [facebook.com/jahidsinha1](https://www.facebook.com/jahidsinha1)
+
+## Support the project
+
+HelloSquare is free and stays free. If it saves you time or money, you can buy the team a cup of tea at
+**[jahidsinha.com/cha](https://jahidsinha.com/cha/)** (bKash, or Bangla QR from any bank or mobile wallet app).
+Starring the repository and reporting bugs helps too.
+
+The admin panel has the same "Support HelloSquare" link at the bottom of the menu. Shop owners can hide it by
+setting `HELLOSQUARE_SUPPORT_URL=` (empty) in `.env`.
+
+## What your shop tells the project
+
+A live shop sends its web address and HelloSquare version to the HelloSquare project (jahidsinha.com) once a week, so the author knows
+who uses it. Nothing else is sent: no orders, customers, sales or settings. See it with
+`php artisan hellosquare:report-shop --show`; turn it off with `HELLOSQUARE_REPORT_SHOP=false` in `.env`.
+
+## Status
+
+All features are covered by automated tests (unit, feature and browser). Start each payment, courier, SMS
+and pixel integration in sandbox or test mode first. Known limitations: [docs/KNOWN_ISSUES.md](docs/KNOWN_ISSUES.md).
+
+## Tech stack
+
+Laravel 13 · Livewire 4 · Alpine.js · Tailwind CSS 4 · MariaDB · Nginx + PHP-FPM · Pest · Playwright.
+
+## Contributing & security
+
+- [CONTRIBUTING.md](CONTRIBUTING.md) (first pull request: sign the [CLA](CLA.md))
+- Report vulnerabilities privately: [SECURITY.md](SECURITY.md)
+
+## License
+
+HelloSquare is free software under the **GNU Affero General Public License v3.0** ([LICENSE](LICENSE)),
+with one additional term in [NOTICE](NOTICE):
+
+- ✅ You may use it for your shop, change it, and charge clients for setting it up.
+- ✅ Your shop keeps a small visible credit, *"Powered by HelloSquare, by Jahid Sinha"*, in the footer or
+  on the About page (shown by default).
+- ✅ If you change the code and run it as a public website, you must share your changed source code under
+  the same licence.
+- ❌ You may not turn it into a closed-source product. Need that? Ask for a **commercial licence**.
+
+The HelloSquare name and logo are covered by [TRADEMARKS.md](TRADEMARKS.md).
+
+Created by **Jahid Sinha**.
