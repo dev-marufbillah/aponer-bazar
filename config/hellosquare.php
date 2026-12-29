@@ -101,9 +101,9 @@ return [
         'instagram_url' => '',
         'youtube_url' => '',
         'tiktok_url' => '',
-        'attribution_placement' => 'footer',
+        'attribution_placement' => 'about',
         // Footer credit line (editable in Admin → Settings → Business).
-        'developer_credit' => 'Developed & Maintained by Maruf Salauddin.',
+        'developer_credit' => 'Powered by Maruf Salauddin.',
         // Printed on invoices. Empty invoice name = the business name.
         'invoice_name' => '',
         'bin' => '',

@@ -26,6 +26,8 @@ class CatalogSeeder extends Seeder
             'business.site_name' => 'আপনার বাজার | APONER BAZAR',
             'business.tagline' => 'Fresh, trusted products delivered across Bangladesh',
             'business.address' => 'Dhaka, Bangladesh',
+            'business.developer_credit' => 'Powered by Maruf Salauddin.',
+            'business.attribution_placement' => 'about',
             'storefront.hero_title' => 'Pure food, honestly sourced',
             'storefront.hero_subtitle' => 'Oils, honey, ghee, rice and spices from trusted farms — delivered to your door.',
         ] as $key => $value) {
